@@ -1,11 +1,40 @@
+using LibraryManagerCs.Domain.Enums;
+
 namespace LibraryManagerCs.Domain.Entities;
 
 public class Loan
 {
     // Properties
+    public string? Id { get; private set; }
+    public Book? Book { get; private set; }
+    public Member? Member { get; private set; }
+    public LoanType Type { get; private set; }
+    public DateTime? StartDate { get; private set; }
+    public DateTime? DueDate { get; private set; }
+    public DateTime? ReturnDate { get; private set; }
+    public LoanStatus Status { get; private set; }
     
     // Constructors
+    public Loan(Book book, Member member, LoanType type, DateTime dueDate)
+    {
+        Id = Utils.GenerateId();
+        Book = book;
+        Member = member;
+        Type = type;
+        StartDate = DateTime.Now;
+        DueDate = dueDate;
+        Status = LoanStatus.Active;
+    }
+    
+    public Loan() {}
     
     // Methods
-    
+    public bool IsOverDue() => Status.Equals(LoanStatus.Active) && DateTime.Now > DueDate;
+
+    public void RegisterReturn(DateTime returnDate)
+    {
+        ReturnDate = returnDate;
+        Status = LoanStatus.Returned;
+    }
+
 }
