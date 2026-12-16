@@ -1,6 +1,7 @@
 namespace LibraryManagerCs.Domain.Enums;
 
-public class LoanStatus
+public enum LoanStatus
 {
-    
+    Active,
+    Returned
 }
