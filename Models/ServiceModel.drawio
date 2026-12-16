@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="ndKMo_Wyz4lgNJpJuCXg">
-    <mxGraphModel dx="1659" dy="754" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="778" dy="811" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -11,22 +11,22 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="R8icaDBpYDMDS4F7sVtO-7" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#B0A4FF;strokeColor=#56517e;strokeWidth=2;fontColor=#312D47;" value="BookService" vertex="1">
-          <mxGeometry height="170" width="231" x="202" y="56.5" as="geometry">
+          <mxGeometry height="206" width="231" x="128" y="38.5" as="geometry">
             <mxRectangle height="30" width="90" x="160" y="110" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="R8icaDBpYDMDS4F7sVtO-8" parent="R8icaDBpYDMDS4F7sVtO-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#312D47;" value="- BookRepository: IBookRepository" vertex="1">
-          <mxGeometry height="24" width="231" y="26" as="geometry" />
+        <mxCell id="R8icaDBpYDMDS4F7sVtO-8" parent="R8icaDBpYDMDS4F7sVtO-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#312D47;" value="- BookRepository : IBookRepository&lt;div&gt;- LoanRepository : ILoanRepository&lt;/div&gt;" vertex="1">
+          <mxGeometry height="42" width="231" y="26" as="geometry" />
         </mxCell>
         <mxCell id="R8icaDBpYDMDS4F7sVtO-9" parent="R8icaDBpYDMDS4F7sVtO-7" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="231" y="50" as="geometry" />
+          <mxGeometry height="8" width="231" y="68" as="geometry" />
         </mxCell>
-        <mxCell id="R8icaDBpYDMDS4F7sVtO-10" parent="R8icaDBpYDMDS4F7sVtO-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#312D47;" value="+ RegisterBook(Book book) : Book&lt;div&gt;+ UpdateBook(Book book) : Book&lt;/div&gt;&lt;div&gt;+ RetireBook(GUID id) : void&lt;/div&gt;&lt;div&gt;+ GetBookById(GUID id) : Book&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ SearchBooks(string term) : List&amp;lt;Book&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ GetAllBooks() : List&amp;lt;Book&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ GetAvailableBooks() : List&amp;lt;Book&amp;gt;&amp;nbsp;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="112" width="231" y="58" as="geometry" />
+        <mxCell id="R8icaDBpYDMDS4F7sVtO-10" parent="R8icaDBpYDMDS4F7sVtO-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#312D47;" value="+ RegisterBook(Book book) : Book&lt;div&gt;+ UpdateBook(Book book) : Book&lt;/div&gt;&lt;div&gt;+ RetireBook(GUID id) : void&lt;/div&gt;&lt;div&gt;+ GetBookById(GUID id) : Book&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ SearchBooks(string term) : List&amp;lt;Book&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ GetAllBooks() : List&amp;lt;Book&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ GetAvailableBooks() : List&amp;lt;Book&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ GetBorrowedBooks() : List&amp;lt;Book&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="231" y="76" as="geometry" />
         </mxCell>
         <mxCell id="R8icaDBpYDMDS4F7sVtO-78" edge="1" parent="1" source="R8icaDBpYDMDS4F7sVtO-23" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=blockThin;endFill=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="R8icaDBpYDMDS4F7sVtO-54">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="572.43" y="242.23" as="sourcePoint" />
+          <mxGeometry relative="1" x="0.4261" as="geometry">
+            <mxPoint x="540.47" y="257.54" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="R8icaDBpYDMDS4F7sVtO-81" edge="1" parent="1" source="R8icaDBpYDMDS4F7sVtO-23" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=blockThin;endFill=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="R8icaDBpYDMDS4F7sVtO-50">
@@ -47,21 +47,21 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="R8icaDBpYDMDS4F7sVtO-23" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#B0A4FF;strokeColor=#56517e;strokeWidth=2;fontColor=#312D47;" value="LoanService&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="213" width="275" x="506" y="13.5" as="geometry">
+          <mxGeometry height="245.25" width="394" x="406" y="-21" as="geometry">
             <mxRectangle height="30" width="90" x="160" y="110" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
         <mxCell id="R8icaDBpYDMDS4F7sVtO-24" parent="R8icaDBpYDMDS4F7sVtO-23" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#312D47;" value="- BookRepository: IBookRepository&lt;div&gt;- MemberRepository: IMemberRepository&lt;/div&gt;&lt;div&gt;- LoanRepository: ILoanRepository&lt;/div&gt;" vertex="1">
-          <mxGeometry height="54" width="275" y="26" as="geometry" />
+          <mxGeometry height="54" width="394" y="26" as="geometry" />
         </mxCell>
         <mxCell id="R8icaDBpYDMDS4F7sVtO-25" parent="R8icaDBpYDMDS4F7sVtO-23" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="275" y="80" as="geometry" />
+          <mxGeometry height="8" width="394" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="R8icaDBpYDMDS4F7sVtO-26" parent="R8icaDBpYDMDS4F7sVtO-23" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#312D47;" value="&lt;div&gt;+ CreateLoan(GUID bookId, GUID memberId, LoanType type) : Loan&lt;/div&gt;&lt;div&gt;+ RegisterReturn(GUID loanId) : void&lt;/div&gt;&lt;div&gt;+ GetLoanById(int id) : Loan&lt;/div&gt;&lt;div&gt;+&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(49, 45, 71), rgb(197, 194, 216));&quot;&gt;GetActiveLoans() : List&amp;lt;Loan&amp;gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;+ GetOverdueLoans() : List&amp;lt;Loan&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ GetLoansByMember(GUID id) : List&amp;lt;Loan&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ GetLoansByBook(GUID bookId) : List&amp;lt;Loan&amp;gt;&amp;nbsp;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="125" width="275" y="88" as="geometry" />
+        <mxCell id="R8icaDBpYDMDS4F7sVtO-26" parent="R8icaDBpYDMDS4F7sVtO-23" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#312D47;" value="&lt;div&gt;+ CreateLoan(GUID bookId, GUID memberId, LoanType type) : Loan&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(49, 45, 71), rgb(197, 194, 216));&quot;&gt;+ GetLoanById(Guid loanId) : Loan&lt;/span&gt;&lt;/div&gt;&lt;div&gt;+&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(49, 45, 71), rgb(197, 194, 216));&quot;&gt;GetActiveLoans() : List&amp;lt;Loan&amp;gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;+ GetOverdueLoans() : List&amp;lt;Loan&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ GetLoansByMember(GUID memberId) : List&amp;lt;Loan&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ GetLoansByBook(GUID bookId) : List&amp;lt;Loan&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ GetLoansBetween(DateOnly firstDay, DateOnly secDay) : List&amp;lt;Loan&amp;gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;+ RegisterReturn(GUID loanId) : void&lt;/div&gt;&lt;/div&gt;&lt;div&gt;+ GetReturns() : List&amp;lt;Loan&amp;gt;&lt;/div&gt;&lt;div&gt;+ GetLateReturns() : List&amp;lt;Loan&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="157.25" width="394" y="88" as="geometry" />
         </mxCell>
         <mxCell id="R8icaDBpYDMDS4F7sVtO-27" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#B0A4FF;strokeColor=#56517e;strokeWidth=2;fontColor=#312D47;" value="&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;div&gt;ILoanRepository&lt;/div&gt;" vertex="1">
-          <mxGeometry height="74" width="140.5" x="885.25" y="465" as="geometry">
+          <mxGeometry height="74" width="140.5" x="901.75" y="465" as="geometry">
             <mxRectangle height="30" width="90" x="160" y="110" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -78,10 +78,10 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="R8icaDBpYDMDS4F7sVtO-82" edge="1" parent="1" source="R8icaDBpYDMDS4F7sVtO-41" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=blockThin;endFill=1;" target="R8icaDBpYDMDS4F7sVtO-54">
-          <mxGeometry relative="1" as="geometry">
+          <mxGeometry relative="1" x="-0.0113" as="geometry">
             <Array as="points">
-              <mxPoint x="897.8" y="331.2" />
-              <mxPoint x="610.3" y="331.2" />
+              <mxPoint x="895" y="320.7" />
+              <mxPoint x="537.3" y="320.7" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -95,7 +95,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="R8icaDBpYDMDS4F7sVtO-41" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#B0A4FF;strokeColor=#56517e;strokeWidth=2;fontColor=#312D47;" value="ReportService" vertex="1">
-          <mxGeometry height="183.5" width="242" x="834.5" y="43" as="geometry">
+          <mxGeometry height="183.5" width="242" x="851" y="40.75" as="geometry">
             <mxRectangle height="30" width="90" x="160" y="110" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -131,7 +131,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="R8icaDBpYDMDS4F7sVtO-45" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#B0A4FF;strokeColor=#56517e;strokeWidth=2;fontColor=#312D47;" value="MemberService" vertex="1">
-          <mxGeometry height="215" width="263" x="1157" y="11.5" as="geometry">
+          <mxGeometry height="215" width="263" x="1157" y="9.25" as="geometry">
             <mxRectangle height="30" width="90" x="160" y="110" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -159,7 +159,7 @@
           <mxGeometry height="18" width="140.5" y="56" as="geometry" />
         </mxCell>
         <mxCell id="R8icaDBpYDMDS4F7sVtO-54" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#B0A4FF;strokeColor=#56517e;strokeWidth=2;fontColor=#312D47;" value="&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;div&gt;IBookRepository&lt;/div&gt;" vertex="1">
-          <mxGeometry height="74" width="140.5" x="540" y="362" as="geometry">
+          <mxGeometry height="82" width="140.5" x="470" y="359" as="geometry">
             <mxRectangle height="30" width="90" x="160" y="110" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -169,8 +169,11 @@
         <mxCell id="R8icaDBpYDMDS4F7sVtO-56" parent="R8icaDBpYDMDS4F7sVtO-54" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="8" width="140.5" y="48" as="geometry" />
         </mxCell>
+        <mxCell id="pLlJ8ICYyz7pghh0Pb83-2" parent="R8icaDBpYDMDS4F7sVtO-54" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="140.5" y="56" as="geometry" />
+        </mxCell>
         <mxCell id="R8icaDBpYDMDS4F7sVtO-57" parent="R8icaDBpYDMDS4F7sVtO-54" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#312D47;" value="&lt;div&gt;&amp;nbsp;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="18" width="140.5" y="56" as="geometry" />
+          <mxGeometry height="18" width="140.5" y="64" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

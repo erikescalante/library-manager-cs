@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="WIGy5NLvJoYDbn_1yZjp">
-    <mxGraphModel dx="2459" dy="754" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1734" dy="493" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -25,18 +25,18 @@
           <mxGeometry height="68" width="240" y="167" as="geometry" />
         </mxCell>
         <mxCell id="MVpFvIajDEsOxjZy1GE_-9" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#B0A4FF;strokeColor=#56517e;strokeWidth=2;fontColor=#312D47;" value="Book" vertex="1">
-          <mxGeometry height="220" width="163" x="-410" y="90" as="geometry">
+          <mxGeometry height="228" width="163" x="-410" y="90" as="geometry">
             <mxRectangle height="30" width="90" x="160" y="110" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="MVpFvIajDEsOxjZy1GE_-10" parent="MVpFvIajDEsOxjZy1GE_-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#312D47;" value="+ Id: GUID&lt;div&gt;+ ISBN: string&lt;/div&gt;&lt;div&gt;+ Title: string&lt;/div&gt;&lt;div&gt;+ Author: string&lt;/div&gt;&lt;div&gt;+ Publisher: string&lt;/div&gt;&lt;div&gt;+ PublicationYear: int&lt;/div&gt;&lt;div&gt;+ AcquisitionDate: DateOnly&lt;/div&gt;&lt;div&gt;+ IsActive: bool&lt;/div&gt;" vertex="1">
-          <mxGeometry height="131" width="163" y="26" as="geometry" />
+        <mxCell id="MVpFvIajDEsOxjZy1GE_-10" parent="MVpFvIajDEsOxjZy1GE_-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#312D47;" value="+ Id: GUID&lt;div&gt;+ ISBN: string&lt;/div&gt;&lt;div&gt;+ Title: string&lt;/div&gt;&lt;div&gt;+ Author: string&lt;/div&gt;&lt;div&gt;+ Genre: string&lt;/div&gt;&lt;div&gt;+ Publisher: string&lt;/div&gt;&lt;div&gt;+ PublicationYear: int&lt;/div&gt;&lt;div&gt;+ AcquisitionDate: DateOnly&lt;/div&gt;&lt;div&gt;+ IsActive: bool&lt;/div&gt;" vertex="1">
+          <mxGeometry height="139" width="163" y="26" as="geometry" />
         </mxCell>
         <mxCell id="MVpFvIajDEsOxjZy1GE_-11" parent="MVpFvIajDEsOxjZy1GE_-9" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="163" y="157" as="geometry" />
+          <mxGeometry height="8" width="163" y="165" as="geometry" />
         </mxCell>
         <mxCell id="MVpFvIajDEsOxjZy1GE_-12" parent="MVpFvIajDEsOxjZy1GE_-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#312D47;" value="+ UpdateDetails(): void&lt;div&gt;&lt;div&gt;+ Activate(): void&lt;/div&gt;&lt;div&gt;+ Deactivate(): void&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="55" width="163" y="165" as="geometry" />
+          <mxGeometry height="55" width="163" y="173" as="geometry" />
         </mxCell>
         <mxCell id="MVpFvIajDEsOxjZy1GE_-13" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#B0A4FF;strokeColor=#56517e;strokeWidth=2;fontColor=#312D47;" value="ReaderMember&amp;nbsp;" vertex="1">
           <mxGeometry height="78" width="230" x="-42" y="410" as="geometry">
@@ -95,7 +95,7 @@
             <mxRectangle height="30" width="90" x="160" y="110" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="MVpFvIajDEsOxjZy1GE_-23" parent="MVpFvIajDEsOxjZy1GE_-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#312D47;" value="+ Id: GUID&lt;div&gt;+ Book: Book&lt;/div&gt;&lt;div&gt;+ Member: Member&lt;/div&gt;&lt;div&gt;+ Type: LoanType&lt;/div&gt;&lt;div&gt;+ StartDate: DateTime&lt;/div&gt;&lt;div&gt;+ DueDate: DateTime&lt;/div&gt;&lt;div&gt;+ ReturnDate: DateTime?&lt;/div&gt;&lt;div&gt;+ Status: LoanSatus&lt;/div&gt;" vertex="1">
+        <mxCell id="MVpFvIajDEsOxjZy1GE_-23" parent="MVpFvIajDEsOxjZy1GE_-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#312D47;" value="+ Id: GUID&lt;div&gt;+ Book: Book&lt;/div&gt;&lt;div&gt;+ Member: Member&lt;/div&gt;&lt;div&gt;+ Type: LoanType&lt;/div&gt;&lt;div&gt;+ StartDate: DateTime&lt;/div&gt;&lt;div&gt;+ DueDate: DateTime&lt;/div&gt;&lt;div&gt;+ ReturnDate: DateTime?&lt;/div&gt;&lt;div&gt;+ Status: LoanStatus&lt;/div&gt;" vertex="1">
           <mxGeometry height="123" width="252" y="26" as="geometry" />
         </mxCell>
         <mxCell id="MVpFvIajDEsOxjZy1GE_-24" parent="MVpFvIajDEsOxjZy1GE_-22" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
@@ -133,7 +133,7 @@
           <mxGeometry height="18" width="95.5" y="89" as="geometry" />
         </mxCell>
         <mxCell id="tdJWELjKwy7OB3S3QHEP-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
-          <mxGeometry height="30" width="60" x="-470" y="85" as="geometry" />
+          <mxGeometry height="30" width="60" x="-470" y="83" as="geometry" />
         </mxCell>
         <mxCell id="tdJWELjKwy7OB3S3QHEP-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0..*" vertex="1">
           <mxGeometry height="30" width="60" x="-480" y="494" as="geometry" />
