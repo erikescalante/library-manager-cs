@@ -1,3 +1,3 @@
 namespace LibraryManagerCs.Domain.DTOs;
 
-public record BookUpdateDto(string Isbn, string Title, string Author, string Publisher, int PublicationYear) { }
+public record BookUpdateDto(string Isbn, string Author, string Genre, string Title, string Publisher, int PublicationYear) { }

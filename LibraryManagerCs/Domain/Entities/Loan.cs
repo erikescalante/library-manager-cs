@@ -6,12 +6,12 @@ namespace LibraryManagerCs.Domain.Entities;
 public class Loan
 {
     // Properties
-    public string? Id { get; private set; }
-    public Book? Book { get; private set; }
-    public Member? Member { get; private set; }
+    public string Id { get; private set; }
+    public Book Book { get; private set; }
+    public Member Member { get; private set; }
     public LoanType Type { get; private set; }
-    public DateTime? StartDate { get; private set; }
-    public DateTime? DueDate { get; private set; }
+    public DateTime StartDate { get; private set; }
+    public DateTime DueDate { get; private set; }
     public DateTime? ReturnDate { get; private set; }
     public LoanStatus Status { get; private set; }
     
@@ -27,13 +27,14 @@ public class Loan
         Status = LoanStatus.Active;
     }
     
-    public Loan() {}
-    
     // Methods
     public bool IsOverDue() => Status.Equals(LoanStatus.Active) && DateTime.Now > DueDate;
 
     public void RegisterReturn(DateTime returnDate)
     {
+        if (Status != LoanStatus.Active)
+            throw new InvalidOperationException("El préstamo ya fue devuelto."); 
+        
         ReturnDate = returnDate;
         Status = LoanStatus.Returned;
     }
