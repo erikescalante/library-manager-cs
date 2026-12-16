@@ -1,5 +1,6 @@
-using LibraryManagerCs.Domain.Entities.DTOs;
+using LibraryManagerCs.Domain.DTOs;
 using LibraryManagerCs.Domain.Enums;
+using LibraryManagerCs.Domain.Helpers;
 
 namespace LibraryManagerCs.Domain.Entities;
 
@@ -40,7 +41,7 @@ public abstract class Member
         FirstName = memberDto.FirstName;
         LastName = memberDto.LastName;
         PhoneNumber = memberDto.PhoneNumber;
-        Address = memberDto.PhoneNumber;
+        Address = memberDto.Address;
     }
     
 }

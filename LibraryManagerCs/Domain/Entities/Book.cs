@@ -1,4 +1,5 @@
-using LibraryManagerCs.Domain.Entities.DTOs;
+using LibraryManagerCs.Domain.DTOs;
+using LibraryManagerCs.Domain.Helpers;
 
 namespace LibraryManagerCs.Domain.Entities;
 

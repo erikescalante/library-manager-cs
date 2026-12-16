@@ -1,4 +1,5 @@
 using LibraryManagerCs.Domain.Enums;
+using LibraryManagerCs.Domain.Helpers;
 
 namespace LibraryManagerCs.Domain.Entities;
 

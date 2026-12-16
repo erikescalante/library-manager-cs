@@ -1,4 +1,4 @@
-namespace LibraryManagerCs.Domain.Entities;
+namespace LibraryManagerCs.Domain.Helpers;
 
 public static class Utils
 {
