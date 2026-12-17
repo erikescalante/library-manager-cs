@@ -5,11 +5,11 @@ using LibraryManagerCs.Repositories.Interfaces;
 
 namespace LibraryManagerCs.Services;
 
-public class MemberService
+public class MemberService(IMemberRepository memberRepository, ILoanRepository loanRepository)
 {
     /**** PROPERTIES ****/
-    private IMemberRepository MemberRepository { get; } = new MemberRepository();
-    private ILoanRepository LoanRepository { get; } = new LoanRepository();
+    private IMemberRepository MemberRepository { get; } = memberRepository;
+    private ILoanRepository LoanRepository { get; } = loanRepository;
     
     /**** METHODS ****/
     public Member RegisterMember(Member member)

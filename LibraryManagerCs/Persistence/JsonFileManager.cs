@@ -5,10 +5,10 @@ namespace LibraryManagerCs.Persistence;
 public class JsonFileManager
 {
     /**** PROPERTIES ****/
-    private static readonly JsonSerializerOptions _optionsWrite =
+    private static readonly JsonSerializerOptions OptionsWrite =
         new() { WriteIndented = true, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping };
     
-    private static readonly JsonSerializerOptions _optionsRead =
+    private static readonly JsonSerializerOptions OptionsRead =
         new() { PropertyNameCaseInsensitive = true };
     
     /**** METHODS ****/
@@ -18,7 +18,7 @@ public class JsonFileManager
         if (!string.IsNullOrEmpty(directory))
             Directory.CreateDirectory(directory);
 
-        string json = JsonSerializer.Serialize(data, _optionsWrite);
+        string json = JsonSerializer.Serialize(data, OptionsWrite);
         File.WriteAllText(path, json);
     }
     
@@ -31,7 +31,7 @@ public class JsonFileManager
         if (string.IsNullOrWhiteSpace(json))
             return [];
 
-        return JsonSerializer.Deserialize<List<T>>(json, _optionsRead)
+        return JsonSerializer.Deserialize<List<T>>(json, OptionsRead)
                ?? throw new InvalidDataException($"El archivo '{path}' no contiene datos válidos.");
     }
 }

@@ -6,12 +6,12 @@ using LibraryManagerCs.Repositories.Interfaces;
 
 namespace LibraryManagerCs.Services;
 
-public class LoanService
+public class LoanService(IBookRepository bookRepository, IMemberRepository memberRepository, ILoanRepository loanRepository)
 {
     /**** PROPERTIES ****/
-    private ILoanRepository LoanRepository { get; } = new LoanRepository();
-    private IBookRepository BookRepository { get; } = new BookRepository();
-    private IMemberRepository MemberRepository { get; } = new MemberRepository();
+    private IBookRepository BookRepository { get; } = bookRepository;
+    private IMemberRepository MemberRepository { get; } = memberRepository;
+    private ILoanRepository LoanRepository { get; } = loanRepository;
     
     /**** METHODS ****/
     

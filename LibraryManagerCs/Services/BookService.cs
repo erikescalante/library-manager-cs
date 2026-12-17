@@ -5,11 +5,11 @@ using LibraryManagerCs.Repositories.Interfaces;
 
 namespace LibraryManagerCs.Services;
 
-public class BookService
+public class BookService(IBookRepository bookRepository, ILoanRepository loanRepository)
 {
     /**** PROPERTIES ****/
-    private IBookRepository BookRepository { get; } = new BookRepository();
-    private ILoanRepository LoanRepository { get; } = new LoanRepository();
+    private IBookRepository BookRepository { get; } = bookRepository;
+    private ILoanRepository LoanRepository { get; } = loanRepository;
 
     /**** METHODS ****/
     public Book RegisterBook(Book book)
