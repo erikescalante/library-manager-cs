@@ -1,0 +1,42 @@
+[
+  {
+    "Id": "3e4a329",
+    "Dni": "01234567",
+    "FirstName": "Satoru",
+    "LastName": "Gojo",
+    "PhoneNumber": "88-123-45",
+    "Address": "preparatoria Jujutsu",
+    "RegistrationDate": "2026-12-17",
+    "IsActive": true
+  },
+  {
+    "Id": "96c47d5",
+    "Dni": "12345678",
+    "FirstName": "Yuji",
+    "LastName": "Itadori",
+    "PhoneNumber": "88-234-56",
+    "Address": "preparatoria Jujutsu",
+    "RegistrationDate": "2026-12-17",
+    "IsActive": true
+  },
+  {
+    "Id": "a5d640b",
+    "Dni": "23456789",
+    "FirstName": "Megumi",
+    "LastName": "Fushiguro",
+    "PhoneNumber": "88-345-67",
+    "Address": "preparatoria Jujutsu",
+    "RegistrationDate": "2026-12-17",
+    "IsActive": true
+  },
+  {
+    "Id": "62f3e3f",
+    "Dni": "34567891",
+    "FirstName": "Nobara",
+    "LastName": "Kugisaki",
+    "PhoneNumber": "88-456-78",
+    "Address": "preparatoria Jujutsu",
+    "RegistrationDate": "2026-12-17",
+    "IsActive": true
+  }
+]

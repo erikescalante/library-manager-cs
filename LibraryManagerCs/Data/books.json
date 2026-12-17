@@ -1,0 +1,57 @@
+[
+  {
+    "Id": "f8834f9",
+    "Isbn": "8410018013268",
+    "Author": "Mary W. Shelley",
+    "Title": "Frankenstein",
+    "Genre": "Novel",
+    "Publisher": "Editorial Bruguera",
+    "PublicationYear": 1984,
+    "AcquisitionDate": "2026-12-17",
+    "IsActive": true
+  },
+  {
+    "Id": "2390d55",
+    "Isbn": "9788498385472",
+    "Author": "Khaled Hosseini",
+    "Title": "Cometas en el cielo",
+    "Genre": "Novel",
+    "Publisher": "Salamandra",
+    "PublicationYear": 1818,
+    "AcquisitionDate": "2026-12-17",
+    "IsActive": true
+  },
+  {
+    "Id": "3bae5ce",
+    "Isbn": "isbn3",
+    "Author": "author3",
+    "Title": "title3",
+    "Genre": "genre3",
+    "Publisher": "publisher3",
+    "PublicationYear": 1986,
+    "AcquisitionDate": "2026-12-17",
+    "IsActive": true
+  },
+  {
+    "Id": "f325ec8",
+    "Isbn": "9789874892508",
+    "Author": "Satoshi Yagisawa",
+    "Title": "Mis días en la librería Morisaki",
+    "Genre": "Short novel",
+    "Publisher": "Letras de plata",
+    "PublicationYear": 2010,
+    "AcquisitionDate": "2026-12-17",
+    "IsActive": true
+  },
+  {
+    "Id": "8493080",
+    "Isbn": "9789871187751",
+    "Author": "Robert Louis Stevenson",
+    "Title": "La isla del tesoro",
+    "Genre": "Novel",
+    "Publisher": "Terramar Ediciones",
+    "PublicationYear": 1883,
+    "AcquisitionDate": "2026-12-17",
+    "IsActive": true
+  }
+]
