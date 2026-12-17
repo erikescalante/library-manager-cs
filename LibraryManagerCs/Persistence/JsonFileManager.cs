@@ -12,7 +12,7 @@ public class JsonFileManager
         new() { PropertyNameCaseInsensitive = true };
     
     /**** METHODS ****/
-    public static void WriteFile<T>(string path, List<T> data)
+    public void WriteFile<T>(string path, List<T> data)
     {
         string? directory = Path.GetDirectoryName(path);
         if (!string.IsNullOrEmpty(directory))
@@ -22,7 +22,7 @@ public class JsonFileManager
         File.WriteAllText(path, json);
     }
     
-    public static List<T> ReadFile<T>(string path)
+    public List<T> ReadFile<T>(string path)
     {
         if (!File.Exists(path))
             return [];

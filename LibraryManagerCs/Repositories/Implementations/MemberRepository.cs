@@ -8,25 +8,66 @@ namespace LibraryManagerCs.Repositories.Implementations;
 public class MemberRepository : IMemberRepository
 {
     /**** PROPERTIES ****/
-    private List<Member> Members { get; } = [];
-    private JsonFileManager FileManager { get; } = new JsonFileManager();
+    private readonly JsonFileManager _fileManager;
+    private readonly string _filePath;
+    private readonly List<Member> _members; 
+    
+    /**** PRIVATE DTO FOR JSON ****/
+    private record MemberStorageDto(
+        string MemberType,
+        string Id,
+        string Dni,
+        string FirstName,
+        string LastName,
+        string PhoneNumber,
+        string Address,
+        DateOnly RegistrationDate,
+        bool IsActive
+    );
+    
+    /**** CONSTRUCTOR ****/
+    public MemberRepository(JsonFileManager fileManager, string filePath)
+    {
+        _fileManager = fileManager;
+        _filePath = filePath;
+        _members = Load();
+    }
     
     /**** METHODS ****/
-    public Member GetById(string memberId)
+    private List<Member> Load()
     {
-        throw new NotImplementedException();
+        List<MemberStorageDto> dtos = _fileManager.ReadFile<MemberStorageDto>(_filePath);
+        return dtos.Select(ToDomain).ToList();
     }
 
-    public Member GetByDni(string dni)
+    private void SaveChanges()
     {
-        throw new NotImplementedException();
+        List<MemberStorageDto> dtos = _members.Select(ToStorageDto).ToList();
+        _fileManager.WriteFile(_filePath, dtos);
     }
+    
+    private static MemberStorageDto ToStorageDto(Member m) => new(
+        m switch
+        {
+            ReaderMember => nameof(ReaderMember),
+            RoomReader => nameof(RoomReader),
+            _ => throw new InvalidOperationException($"Member type not suported: {m.GetType().Name}")
+        },
+        m.Id, m.Dni, m.FirstName, m.LastName,
+        m.PhoneNumber, m.Address, m.RegistrationDate, m.IsActive
+    );
 
-    public List<Member> GetAll()
+    private static Member ToDomain(MemberStorageDto dto) => dto.MemberType switch
     {
-        throw new NotImplementedException();
-    }
-
+        nameof(ReaderMember) => new ReaderMember(
+            dto.Id, dto.Dni, dto.FirstName, dto.LastName,
+            dto.PhoneNumber, dto.Address, dto.RegistrationDate, dto.IsActive),
+        nameof(RoomReader) => new RoomReader(
+            dto.Id, dto.Dni, dto.FirstName, dto.LastName,
+            dto.PhoneNumber, dto.Address, dto.RegistrationDate, dto.IsActive),
+        _ => throw new InvalidDataException($"Unknown member type in Json: '{dto.MemberType}'")
+    };
+    
     public void Add(Member member)
     {
         throw new NotImplementedException();
@@ -43,6 +84,21 @@ public class MemberRepository : IMemberRepository
     }
 
     public bool ExistsByDni(string dni)
+    {
+        throw new NotImplementedException();
+    }
+    
+    public Member GetById(string memberId)
+    {
+        throw new NotImplementedException();
+    }
+
+    public Member GetByDni(string dni)
+    {
+        throw new NotImplementedException();
+    }
+
+    public List<Member> GetAll()
     {
         throw new NotImplementedException();
     }
