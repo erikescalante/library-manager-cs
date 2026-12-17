@@ -1,16 +1,12 @@
-using System.Text.Json.Serialization;
 using LibraryManagerCs.Domain.DTOs;
 using LibraryManagerCs.Domain.Enums;
 using LibraryManagerCs.Domain.Helpers;
 
 namespace LibraryManagerCs.Domain.Entities;
 
-[JsonPolymorphic(TypeDiscriminatorPropertyName = "$type")]
-[JsonDerivedType(typeof(ReaderMember), "reader")]
-[JsonDerivedType(typeof(RoomReader), "room")]
 public abstract class Member
 {
-    // Properties
+    /**** PROPERTIES ****/
     public string Id { get; private set; } 
     public string Dni { get; private set; }
     public string FirstName { get; private set; }
@@ -20,7 +16,9 @@ public abstract class Member
     public DateOnly RegistrationDate { get; private set; }
     public bool IsActive { get; private set; }
     
-    // Constructors
+    /**** CONSTRUCTORS ****/
+    
+    // ! Constructor to create a new member
     protected Member(string dni, string firstName, string lastName, string phoneNumber, string address)
     {
         Id = Utils.GenerateId();
@@ -33,6 +31,7 @@ public abstract class Member
         IsActive = true;
     }
 
+    // ! Constructor to 'rehydrate' from persistence (JSON file)
     protected Member(string id, string dni, string firstName, string lastName, string phoneNumber, string address, DateOnly registrationDate, bool isActive)
     {
         Id = id;
@@ -45,7 +44,7 @@ public abstract class Member
         IsActive = isActive;
     }
     
-    // Methods
+    /**** METHODS ****/
     public abstract bool CanRequestLoan(LoanType type);
     public void Activate() => IsActive = true;
     public void Deactivate() => IsActive = false;

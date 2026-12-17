@@ -1,4 +1,3 @@
-using System.Text.Json.Serialization;
 using LibraryManagerCs.Domain.DTOs;
 using LibraryManagerCs.Domain.Helpers;
 
@@ -6,7 +5,7 @@ namespace LibraryManagerCs.Domain.Entities;
 
 public class Book
 {
-    // Properties
+    /**** PROPERTIES ****/
     public string Id { get; private set; } 
     public string Isbn { get; private set; }
     public string Author { get; private set; }
@@ -17,7 +16,9 @@ public class Book
     public DateOnly AcquisitionDate { get; private set; }
     public bool IsActive { get; private set; } = true;
 
-    // Constructors
+    /**** CONSTRUCTORS ****/
+    
+    // ! Constructor to create a new book
     public Book(string isbn, string author, string genre, string title, string publisher, int publicationYear)
     {
         Id = Utils.GenerateId();
@@ -30,21 +31,22 @@ public class Book
         AcquisitionDate  = DateOnly.FromDateTime(DateTime.Now);
     }
     
-    [JsonConstructor]
-    public Book(string id, string isbn, string author, string genre, string title, string publisher, int publicationYear, DateOnly acquisitionDate, bool isActive)
+    // ! Constructor to 'rehydrate' from persistence (JSON file)
+    internal Book(string id, string isbn, string title, string author, string publisher,
+        string genre, int publicationYear, DateOnly acquisitionDate, bool isActive)
     {
         Id = id;
         Isbn = isbn;
         Title = title;
         Author = author;
-        Genre = genre;
         Publisher = publisher;
+        Genre = genre;
         PublicationYear = publicationYear;
         AcquisitionDate = acquisitionDate;
         IsActive = isActive;
     }
     
-    //Methods
+    /**** METHODS ****/
     public void Activate() => IsActive = true;
     public void Deactivate() => IsActive = false;
 
