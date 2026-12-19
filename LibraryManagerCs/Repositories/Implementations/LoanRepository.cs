@@ -40,7 +40,7 @@ public class LoanRepository : ILoanRepository
     private List<Loan> Load()
     {
         List<LoanStorageDto> dtos = _fileManager.ReadFile<LoanStorageDto>(_filePath);
-        return dtos.Select(ToDomain).ToList();
+        return [.. dtos.Select(ToDomain)];
     }
 
     private Loan ToDomain(LoanStorageDto dto)
@@ -53,42 +53,33 @@ public class LoanRepository : ILoanRepository
 
         return new Loan(dto.Id, book, member, dto.Type, dto.StartDate, dto.DueDate, dto.ReturnDate, dto.Status);
     }
-
+    
+    private void SaveChanges()
+    {
+        List<LoanStorageDto> dtos = [.. _loans.Select(ToStorageDto)];
+        _fileManager.WriteFile(_filePath, dtos);
+    }
+    
     private static LoanStorageDto ToStorageDto(Loan l) =>
         new(l.Id, l.Book.Id, l.Member.Id, l.Type, l.StartDate, l.DueDate, l.ReturnDate, l.Status);
     
-    public Loan? GetById(string loanId)
-    {
-        throw new NotImplementedException();
-    }
-
-    public List<Loan> GetAll()
-    {
-        throw new NotImplementedException();
-    }
-
     public void Add(Loan loan)
     {
-        throw new NotImplementedException();
+        _loans.Add(loan);
+        SaveChanges();
     }
+    
+    public bool Exists(string loanId) => _loans.Exists(l => l.Id == loanId);
 
-    public List<Loan> GetByMember(string memberId)
-    {
-        throw new NotImplementedException();
-    }
+    public Loan? GetById(string loanId) => _loans.FirstOrDefault(l => l.Id == loanId);
 
-    public List<Loan> GetByBook(string bookId)
-    {
-        throw new NotImplementedException();
-    }
+    public List<Loan> GetAll() => [.. _loans];
 
-    public List<Loan> GetActiveLoans()
-    {
-        throw new NotImplementedException();
-    }
+    public List<Loan> GetByMember(string memberId) => [.. _loans.Where(l => l.Member.Id == memberId)];
 
-    public List<Loan> GetPastLoans()
-    {
-        throw new NotImplementedException();
-    }
+    public List<Loan> GetByBook(string bookId) => [.. _loans.Where(l => l.Book.Id == bookId)];
+
+    public List<Loan> GetActiveLoans() => [.. _loans.Where(l => l.Status.Equals(LoanStatus.Active))];
+
+    public List<Loan> GetPastLoans() => [.. _loans.Where(l => l.IsOverDue())];
 }
