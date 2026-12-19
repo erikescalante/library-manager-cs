@@ -63,7 +63,7 @@ public class BookRepository : IBookRepository
     public void Update(string bookId, BookUpdateDto bookDto)
     {
         Book selectedBook = _books.FirstOrDefault(b => b.Id == bookId)
-                            ?? throw new KeyNotFoundException($"No se encontró el libro con ID '{bookId}'.");
+                            ?? throw new KeyNotFoundException($"No book with id '{bookId}' was found.");
 
         selectedBook.UpdateDetails(bookDto);
         SaveChanges();

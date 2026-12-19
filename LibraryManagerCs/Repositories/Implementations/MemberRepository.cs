@@ -70,36 +70,27 @@ public class MemberRepository : IMemberRepository
     
     public void Add(Member member)
     {
-        throw new NotImplementedException();
+        _members.Add(member);
+        SaveChanges();
     }
 
     public void Update(string memberId, MemberUpdateDto memberDto)
     {
-        throw new NotImplementedException();
+        Member selectedMember = _members.FirstOrDefault(b => b.Id == memberId)
+                            ?? throw new KeyNotFoundException($"No member with id '{memberId}' was found.");
+
+        selectedMember.UpdateInformation(memberDto);
+        SaveChanges();
     }
 
-    public bool Exists(string memberId)
-    {
-        throw new NotImplementedException();
-    }
+    public bool Exists(string memberId) => _members.Exists(m => m.Id == memberId);
 
-    public bool ExistsByDni(string dni)
-    {
-        throw new NotImplementedException();
-    }
-    
-    public Member? GetById(string memberId)
-    {
-        throw new NotImplementedException();
-    }
+    public bool ExistsByDni(string dni) => _members.Exists(m => m.Dni == dni);
 
-    public Member? GetByDni(string dni)
-    {
-        throw new NotImplementedException();
-    }
+    public Member? GetById(string memberId) => _members.FirstOrDefault(m => m.Id == memberId);
 
-    public List<Member> GetAll()
-    {
-        throw new NotImplementedException();
-    }
+    public Member? GetByDni(string dni) => _members.FirstOrDefault(m => m.Dni == dni);
+
+
+    public List<Member> GetAll() => [.. _members];
 }
