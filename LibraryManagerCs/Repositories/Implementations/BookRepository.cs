@@ -69,6 +69,10 @@ public class BookRepository : IBookRepository
         SaveChanges();
     }
     
+    public bool Exists(string bookId) => _books.Exists(b => b.Id == bookId);
+
+    public bool ExistsByIsbn(string isbn) => _books.Exists(b => b.Isbn == isbn);
+    
     public Book? GetById(string bookId) => _books.FirstOrDefault(b => b.Id == bookId);
 
     public Book? GetByIsbn(string isbn) => _books.FirstOrDefault(b => b.Isbn == isbn);
