@@ -57,7 +57,7 @@ public class LoanRepository : ILoanRepository
     private static LoanStorageDto ToStorageDto(Loan l) =>
         new(l.Id, l.Book.Id, l.Member.Id, l.Type, l.StartDate, l.DueDate, l.ReturnDate, l.Status);
     
-    public Loan GetById(string loanId)
+    public Loan? GetById(string loanId)
     {
         throw new NotImplementedException();
     }

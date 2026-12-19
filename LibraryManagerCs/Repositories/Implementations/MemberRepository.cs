@@ -73,7 +73,7 @@ public class MemberRepository : IMemberRepository
         throw new NotImplementedException();
     }
 
-    public Member Update(string memberId, MemberUpdateDto memberDto)
+    public void Update(string memberId, MemberUpdateDto memberDto)
     {
         throw new NotImplementedException();
     }
@@ -88,12 +88,12 @@ public class MemberRepository : IMemberRepository
         throw new NotImplementedException();
     }
     
-    public Member GetById(string memberId)
+    public Member? GetById(string memberId)
     {
         throw new NotImplementedException();
     }
 
-    public Member GetByDni(string dni)
+    public Member? GetByDni(string dni)
     {
         throw new NotImplementedException();
     }
