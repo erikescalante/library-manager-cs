@@ -7,7 +7,7 @@ namespace LibraryManagerCs.Repositories.Implementations;
 
 public class BookRepository : IBookRepository
 {
-    /**** PROPERTIES ****/
+    /**** FIELDS ****/
     private readonly JsonFileManager _fileManager;
     private readonly string _filePath;
     private readonly List<Book> _books; 
@@ -37,12 +37,12 @@ public class BookRepository : IBookRepository
     private List<Book> Load()
     {
         List<BookStorageDto> dtos = _fileManager.ReadFile<BookStorageDto>(_filePath);
-        return dtos.Select(ToDomain).ToList();
+        return [.. dtos.Select(ToDomain)];
     }
 
     private void SaveChanges()
     {
-        List<BookStorageDto> dtos = _books.Select(ToStorageDto).ToList();
+        List<BookStorageDto> dtos = [.. _books.Select(ToStorageDto)];
         _fileManager.WriteFile(_filePath, dtos);
     }
 
@@ -56,26 +56,22 @@ public class BookRepository : IBookRepository
     
     public void Add(Book book)
     {
-        throw new NotImplementedException();
+        _books.Add(book);
+        SaveChanges();
     }
 
-    public Book Update(string bookId, BookUpdateDto bookDto)
+    public void Update(string bookId, BookUpdateDto bookDto)
     {
-        throw new NotImplementedException();
+        Book selectedBook = _books.FirstOrDefault(b => b.Id == bookId)
+                            ?? throw new KeyNotFoundException($"No se encontró el libro con ID '{bookId}'.");
+
+        selectedBook.UpdateDetails(bookDto);
+        SaveChanges();
     }
     
-    public Book GetById(string bookId)
-    {
-        throw new NotImplementedException();
-    }
+    public Book? GetById(string bookId) => _books.FirstOrDefault(b => b.Id == bookId);
 
-    public Book GetByIsbn(string isbn)
-    {
-        throw new NotImplementedException();
-    }
+    public Book? GetByIsbn(string isbn) => _books.FirstOrDefault(b => b.Isbn == isbn);
 
-    public List<Book> GetAll()
-    {
-        throw new NotImplementedException();
-    }
+    public List<Book> GetAll() => [.. _books];
 }

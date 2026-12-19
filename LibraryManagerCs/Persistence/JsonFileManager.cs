@@ -32,7 +32,7 @@ public class JsonFileManager
             return [];
 
         return JsonSerializer.Deserialize<List<T>>(json, OptionsRead)
-               ?? throw new InvalidDataException($"El archivo '{path}' no contiene datos válidos.");
+               ?? throw new InvalidDataException($"The file '{path}' does not contain valid data.");
     }
 }
 
